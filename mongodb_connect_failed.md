@@ -1,4 +1,4 @@
-C:\WINDOWS\system32>mongo  
+**C:\WINDOWS\system32>mongo**  
 MongoDB shell version v3.4.4
 connecting to: mongodb://127.0.0.1:27017
 2017-06-07T02:37:53.054+0900 W NETWORK  [thread1] Failed to connect to 127.0.0.1:27017 after 5000ms milliseconds, giving up.
@@ -7,7 +7,7 @@ connect@src/mongo/shell/mongo.js:237:13
 @(connect):1:6
 exception: connect failed
 
-C:\WINDOWS\system32>mongod  
+**C:\WINDOWS\system32>mongod**   
 2017-06-07T02:41:25.485+0900 I CONTROL  [initandlisten] MongoDB starting : pid=10492 port=27017 dbpath=C:\data\db\ 64-bit host=DESKTOP-DVC4EHO
 2017-06-07T02:41:25.489+0900 I CONTROL  [initandlisten] targetMinOS: Windows 7/Windows Server 2008 R2
 2017-06-07T02:41:25.492+0900 I CONTROL  [initandlisten] db version v3.4.4
@@ -26,7 +26,7 @@ C:\WINDOWS\system32>mongod
 2017-06-07T02:41:25.509+0900 I CONTROL  [initandlisten] now exiting
 2017-06-07T02:41:25.510+0900 I CONTROL  [initandlisten] shutting down with code:100
 
-C:\WINDOWS\system32>mongod --dbpath C:\Users\user\database\local  
+**C:\WINDOWS\system32>mongod --dbpath C:\Users\user\database\local**  
 2017-06-07T02:43:20.335+0900 I CONTROL  [initandlisten] MongoDB starting : pid=10824 port=27017 dbpath=C:\Users\user\database\local 64-bit host=DESKTOP-DVC4EHO
 2017-06-07T02:43:20.336+0900 I CONTROL  [initandlisten] targetMinOS: Windows 7/Windows Server 2008 R2
 2017-06-07T02:43:20.340+0900 I CONTROL  [initandlisten] db version v3.4.4
@@ -51,7 +51,7 @@ C:\WINDOWS\system32>mongod --dbpath C:\Users\user\database\local
 2017-06-07T02:44:22.412+0900 I NETWORK  [conn1] received client metadata from 127.0.0.1:12453 conn1: { application: { name: "MongoDB Shell" }, driver: { name: "MongoDB Internal Client", version: "3.4.4" }, os: { type: "Windows", name: "Microsoft Windows 8", architecture: "x86_64", version: "6.2 (build 9200)" } }
 
 ---
-C:\WINDOWS\system32>mongo  
+**C:\WINDOWS\system32>mongo**  
 MongoDB shell version v3.4.4
 connecting to: mongodb://127.0.0.1:27017
 2017-06-07T02:37:53.054+0900 W NETWORK  [thread1] Failed to connect to 127.0.0.1:27017 after 5000ms milliseconds, giving up.
