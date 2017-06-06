@@ -51,11 +51,17 @@ exception: connect failed
 2017-06-07T02:44:22.412+0900 I NETWORK  [conn1] received client metadata from 127.0.0.1:12453 conn1: { application: { name: "MongoDB Shell" }, driver: { name: "MongoDB Internal Client", version: "3.4.4" }, os: { type: "Windows", name: "Microsoft Windows 8", architecture: "x86_64", version: "6.2 (build 9200)" } }
 
 ---
-**C:\WINDOWS\system32>mongo**  
+**C:\Users\Kyusung>mongo**  
 MongoDB shell version v3.4.4
 connecting to: mongodb://127.0.0.1:27017
-2017-06-07T02:37:53.054+0900 W NETWORK  [thread1] Failed to connect to 127.0.0.1:27017 after 5000ms milliseconds, giving up.
-2017-06-07T02:37:53.055+0900 E QUERY    [thread1] Error: couldn't connect to server 127.0.0.1:27017, connection attempt failed :
-connect@src/mongo/shell/mongo.js:237:13
-@(connect):1:6
-exception: connect failed
+MongoDB server version: 3.4.4
+Server has startup warnings:
+2017-06-07T02:43:21.146+0900 I CONTROL  [initandlisten]
+2017-06-07T02:43:21.147+0900 I CONTROL  [initandlisten] ** WARNING: Access control is not enabled for the database.
+2017-06-07T02:43:21.152+0900 I CONTROL  [initandlisten] **          Read and write access to data and configuration is unrestricted.
+2017-06-07T02:43:21.153+0900 I CONTROL  [initandlisten]
+%  
+% **use local**  
+switched to db local  
+%  
+% **db.users.find().pretty()**  
