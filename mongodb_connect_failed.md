@@ -52,14 +52,14 @@ exception: connect failed
 
 ---
 **C:\Users\Kyusung>mongo**  
-MongoDB shell version v3.4.4
-connecting to: mongodb://127.0.0.1:27017
-MongoDB server version: 3.4.4
-Server has startup warnings:
-2017-06-07T02:43:21.146+0900 I CONTROL  [initandlisten]
-2017-06-07T02:43:21.147+0900 I CONTROL  [initandlisten] ** WARNING: Access control is not enabled for the database.
-2017-06-07T02:43:21.152+0900 I CONTROL  [initandlisten] **          Read and write access to data and configuration is unrestricted.
-2017-06-07T02:43:21.153+0900 I CONTROL  [initandlisten]
+MongoDB shell version v3.4.4  
+connecting to: mongodb://127.0.0.1:27017  
+MongoDB server version: 3.4.4  
+Server has startup warnings:  
+2017-06-07T02:43:21.146+0900 I CONTROL  [initandlisten]  
+2017-06-07T02:43:21.147+0900 I CONTROL  [initandlisten] ** WARNING: Access control is not enabled for the database.  
+2017-06-07T02:43:21.152+0900 I CONTROL  [initandlisten] ** Read and write access to data and configuration is unrestricted.
+2017-06-07T02:43:21.153+0900 I CONTROL  [initandlisten]  
 %  
 % **use local**  
 switched to db local  
