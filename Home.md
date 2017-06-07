@@ -1,2 +1,2 @@
 - [MongoDB Connection Failed](mongodb_connect_failed)
-- Ubuntu에 Node.js 설치하고 실행하기(setup_node_app_on_ubuntu)
+- [Ubuntu에 Node.js 설치하고 실행하기](setup_node_app_on_ubuntu)
