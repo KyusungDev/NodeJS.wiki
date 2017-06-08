@@ -1,5 +1,5 @@
 ## module.exports?
-모듈화 작업을 위해 Node.js가 CommonJS API 표준을 사용하여 구현한 모듈 로딩 방식이다.
+모듈화 작업을 위해 Node.js가 CommonJS API 표준을 사용하여 구현한 모듈화 선언 방식이다.
 
 ## module.exports와 exports의 차이점
 모듈을 선언하고 사용할 때 두 가지를 혼용해서 사용하는데 둘 간의 차이점은 없다.  
