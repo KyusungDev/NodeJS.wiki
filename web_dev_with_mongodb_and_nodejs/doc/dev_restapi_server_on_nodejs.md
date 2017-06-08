@@ -21,7 +21,7 @@ Node.js를 이용해 간단한 Rest API 서버를 구현한다.
 - underscore
 
 ## 결과
-JSONView 크롬 확장프로그램을 사용하여 서버에 접속하여 JSON 데이터를 출력한다.
+JSONView 크롬 확장프로그램을 사용하여 서버에 접속해서 JSON 데이터를 출력한다.
 ![](https://github.com/KyusungDev/NodeJS/wiki/web_dev_with_mongodb_and_nodejs/images/dev_restapi_server_on_nodejs_1.png)
 
 ## 엔드포인트(RESTFul API URL) 사용(소비) 방법
