@@ -5,6 +5,7 @@
 ## 기타
 - [MongoDB Connection Failed](mongodb_connect_failed)
 - [Ubuntu에 Node.js 설치하고 실행하기](setup_node_app_on_ubuntu)
+- [module.exports에 대해서](how_to_use_module_exports)
 
 ## 웹 서버(네이버 클라우드 플랫폼 사용)
 - [imgPloadr.io](http://220.230.114.234:3300/)

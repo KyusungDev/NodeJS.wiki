@@ -1,5 +1,5 @@
 ## module.exports?
-모듈화 작업을 위해 Node.js가 CommonJS API 표준을 사용하여 구현한 모듈 로딩 방식이다.
+모듈화 작업을 위해 Node.js가 CommonJS API 표준을 사용하여 구현한 모듈화 선언 방식이다.
 
 ## module.exports와 exports의 차이점
 모듈을 선언하고 사용할 때 두 가지를 혼용해서 사용하는데 둘 간의 차이점은 없다.  
@@ -72,9 +72,9 @@ console.log(makeSandwich());
 ```
 
 
-참조 : [JavaScript 표준을 위한 움직임: CommonJS와 AMD](http://d2.naver.com/helloworld/12864)
-참조 : [RequireJS - AMD의 이해와 개발](http://d2.naver.com/helloworld/591319)
-참조 : [module.exports와 exports의 차이점](http://programmingsummaries.tistory.com/340)
-참조 : [The Node.js Way - How `require()` Actually Works](http://fredkschott.com/post/2014/06/require-and-the-module-system/)
-참조 : [[Node.js] Art of Node 정리](http://mobicon.tistory.com/304)
-참조 : [Javascript - 모듈 export/import](http://hochulshin.com/javascript-module-export-import/)
+참조 : [JavaScript 표준을 위한 움직임: CommonJS와 AMD](http://d2.naver.com/helloworld/12864)  
+참조 : [RequireJS - AMD의 이해와 개발](http://d2.naver.com/helloworld/591319)  
+참조 : [module.exports와 exports의 차이점](http://programmingsummaries.tistory.com/340)  
+참조 : [The Node.js Way - How `require()` Actually Works](http://fredkschott.com/post/2014/06/require-and-the-module-system/)  
+참조 : [[Node.js] Art of Node 정리](http://mobicon.tistory.com/304)  
+참조 : [Javascript - 모듈 export/import](http://hochulshin.com/javascript-module-export-import/)  
