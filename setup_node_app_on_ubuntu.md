@@ -49,4 +49,4 @@ data:   [0] OgEM node    app.js 27281   27282 /root/.forever/OgEM.log 5:10:2:48.
 # forever stop app.js // 실행중인 프로세스 종료
 ```
 
-참조 : [forever](https://github.com/foreverjs/forever)
+참조 : [foreverjs](https://github.com/foreverjs/forever)
