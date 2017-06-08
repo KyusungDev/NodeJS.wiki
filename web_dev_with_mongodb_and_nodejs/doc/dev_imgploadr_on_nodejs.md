@@ -42,18 +42,20 @@
 └── server.js
 ```
 
-## 사용 모듈
+## 구현
+웹 사이트의 화면은 반응형 대응을 위해 부트스트랩을 사용한다.
+서버 구조는 express 미들웨어를 사용하여 요청을 처리하고 라우터를 사용해 MVC구조를 만든다.
+뷰는 핸들바를 사용해 구현한다.
 
-module.export 사용 방법
-require 동작 과정 및 사용 방법
+**사용한 미들웨어**
+- morgan
+- body-parser
+- method-override
+- cookieParser
+- errorhandler
+- Handlerbars
 
-express
-express route
-express handlebars
-body-parser
-morgan
-method-override
-errorhandler
+**사용한 모듈**
 moment
 multer
 MD5
@@ -62,4 +64,16 @@ path
 mongoose
 async
 foreverjs
+## DB
+DB는 MongoDB를 사용하며 mongoose를 사용해 스키마를 정의하고 필요한 모델을 만들어 데이터를 저장한다.
+
+
+
+
+
+
+module.export 사용 방법
+require 동작 과정 및 사용 방법
+
+
 
