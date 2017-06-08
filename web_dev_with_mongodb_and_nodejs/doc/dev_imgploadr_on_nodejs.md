@@ -66,5 +66,5 @@
 - foreverjs : Node 앱을 데몬으로 구동하기 위해서 사용함.
 
 ## DB
-DB는 MongoDB를 사용하며 mongoose를 사용해 스키마를 정의하고 필요한 모델을 만들어 데이터를 저장한다.
+DB는 MongoDB를 사용하며 mongoose를 사용해 스키마를 정의하고 모델을 만들어 데이터를 저장한다.
 
