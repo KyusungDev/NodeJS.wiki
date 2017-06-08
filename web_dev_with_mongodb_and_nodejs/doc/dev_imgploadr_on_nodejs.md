@@ -1,6 +1,46 @@
-## 목표
+## 디자인
+- http://imgur.com 사이트 복사판 구현
+- 방문자가 사이트에 이미지를 업로드하고 최신 순서로 정렬된 이미지를 탐색할 수 있게한다.
+- 업로드된 이미지는 제목과 상세 설명, 확대된 이미지를 보여주는 상세 페이지를 갖는다.
+- 방문자는 이미지에 '좋아요'를 하거나 댓글을 남길 수 있다.
+- 공통 사이드바는 리스팅 페이지와 상세 페이지에서 보이며, 가장 유명한 이미지와 최신 댓글 같은 일반적인 자료를 노출한다.
 
-## 구조
+## 파일 구조
+```
+/imgPloadr
+├──/helper
+|  ├── comments.js
+|  ├── images.js
+|  ├── sidebar.js
+|  └── stats.js
+├──/contorllers
+|  ├── home.js
+|  └── image.js
+├──/models
+|  ├── comment.js
+|  ├── image.js
+|  └── index.js
+├──/views
+|  ├──/layouts
+|  |   └── main.handlebars
+|  ├──/partials
+|  |   ├── comments.handlebars
+|  |   ├── popular.handlebars
+|  |   └── stat.handlebars
+|  ├── image.handlebars
+|  └── index.handlebars
+├──/public
+|  ├──/js
+|  |   └── scripts.js
+|  └──/upload
+├──/server
+|  ├──/public
+|  ├──/upload
+|  ├── configure.js
+|  └── routes.js
+├── package.json
+└── server.js
+```
 
 ## 사용 모듈
 
