@@ -1,9 +1,10 @@
-### 노드JS와 몽고DB로 웹 개발 시작하기 (미툰 사티시 / 에이콘)
+### Learn NodeJS
+**노드JS와 몽고DB로 웹 개발 시작하기 (에이콘 / 미툰 사티시)**
 - [노드JS와 몽고DB로 ImgPloadr 개발](dev_imgploadr_on_nodejs) 
 
 ### 기타
 - [MongoDB Connection Failed](mongodb_connect_failed)
 - [Ubuntu에 Node.js 설치하고 실행하기](setup_node_app_on_ubuntu)
 
-### 현재 실행중인 App (네이버 클라우드 플랫폼 사용)
+### 웹 서버(네이버 클라우드 플랫폼 사용)
 - [imgPloadr.io](http://220.230.114.234:3300/)
