@@ -47,7 +47,7 @@
 - 서버는 express 미들웨어를 사용하여 요청을 처리하고 라우터를 사용해 MVC구조를 만든다.  
 - 뷰는 핸들바를 사용해 템플릿을 만들고 컨트롤러를 통해 렌더링하는 형태로 구현한다.  
 
-**사용 미들웨어**
+**express 모듈**
 - morgan
 - body-parser
 - method-override
@@ -57,7 +57,8 @@
 
 참조 : [Node.js express 모듈](http://blog.movenext.co.kr/87)
 
-**사용 모듈**
+**기타 모듈**
+- express
 - moment
 - multer
 - MD5
@@ -65,7 +66,6 @@
 - path
 - mongoose
 - async
-- foreverjs : Node 앱을 데몬으로 구동하기 위해서 사용함.
 
 ## DB
 DB는 MongoDB를 사용하며 mongoose를 사용해 스키마를 정의하고 모델을 만들어 데이터를 저장한다.
