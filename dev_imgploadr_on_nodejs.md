@@ -4,6 +4,22 @@
 
 ## 사용 모듈
 
-## 기타
-- 네이버 클라우드 플랫폼(체험기간)을 사용하여 App 실행 중  
-[imgPloadr.io 바로가기](http://220.230.114.234:3300/)
+module.export 사용 방법
+require 동작 과정 및 사용 방법
+
+express
+express route
+express handlebars
+body-parser
+morgan
+method-override
+errorhandler
+moment
+multer
+MD5
+fs
+path
+mongoose
+async
+foreverjs
+
