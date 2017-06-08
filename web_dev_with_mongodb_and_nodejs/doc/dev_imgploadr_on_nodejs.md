@@ -54,7 +54,9 @@
 - cookieParser
 - errorhandler
 - Handlerbars
-  
+
+참조 : [Node.js express 모듈](http://blog.movenext.co.kr/87)
+
 **사용 모듈**
 - moment
 - multer
@@ -64,8 +66,6 @@
 - mongoose
 - async
 - foreverjs : Node 앱을 데몬으로 구동하기 위해서 사용함.
-
-참조 : [Node.js 미들웨어](http://blog.movenext.co.kr/87)
 
 ## DB
 DB는 MongoDB를 사용하며 mongoose를 사용해 스키마를 정의하고 모델을 만들어 데이터를 저장한다.
