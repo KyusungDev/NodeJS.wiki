@@ -68,3 +68,5 @@
 ## DB
 DB는 MongoDB를 사용하며 mongoose를 사용해 스키마를 정의하고 모델을 만들어 데이터를 저장한다.
 
+## 결과
+![](https://github.com/KyusungDev/NodeJS/wiki/web_dev_with_mongodb_and_nodejs/images/dev_imgploadr_on_nodejs_1.png)
